@@ -56,9 +56,11 @@ Change these values to re-theme the page. A few decorative section backgrounds a
 
 ### 3. Change the typography
 
-AETHER uses Space Grotesk for display headings and DM Sans for body text. Both are loaded from Google Fonts in `index.html`.
+AETHER uses Space Grotesk for display headings and DM Sans for body text. Both are loaded from Google Fonts in `index.html` and are licensed under the SIL Open Font License 1.1.
 
-To use different fonts, update the Google Fonts link and the `--font-display` and `--font-body` variables in `css/style.css`.
+To use different fonts, update the Google Fonts link and the `--font-display` and `--font-body` variables in `css/style.css`. See `CREDITS.md` for font sources and license notes.
+
+**External font requests:** The default setup loads fonts from Google's servers. A visitor's browser therefore contacts Google when the page loads. If you prefer not to make that external request, you can self-host properly licensed font files instead. If you do, include the applicable OFL license and copyright notice with the font files. Consider the privacy information and disclosure requirements that apply to your own website and visitors.
 
 ### 4. Update links and calls to action
 
