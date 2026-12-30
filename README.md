@@ -20,6 +20,9 @@ For a more reliable local preview, use a simple static server such as the VS Cod
 aether-template/
 ├── index.html
 ├── README.md
+├── LICENSE.md
+├── CREDITS.md
+├── CHANGELOG.md
 ├── css/
 │   └── style.css
 └── js/
@@ -101,6 +104,16 @@ Your published URL will appear in the Pages settings. If you use a custom domain
 - [ ] Check colour contrast and keyboard navigation.
 - [ ] Add your own favicon and social sharing image.
 
+## License and credits
+
+- `LICENSE.md` explains the single-purchaser, single-website usage license.
+- The license allows use on a personal website or a business website owned and operated by the purchaser.
+- Client websites, redistribution, resale, and sharing the source files are not permitted under the standard license.
+- `CREDITS.md` lists the typefaces and third-party asset notes.
+- `CHANGELOG.md` records template updates.
+
+Read these files before using or distributing the template. Third-party assets remain subject to their own terms.
+
 ## Notes
 
 - No build tools or package dependencies are required.
@@ -108,6 +121,3 @@ Your published URL will appear in the Pages settings. If you use a custom domain
 - The stylesheet includes a reduced-motion preference for visitors who request less animation.
 - Google Fonts requires an internet connection. If you need fully self-hosted fonts, download and configure licensed font files separately.
 
-## Template licensing
-
-No separate commercial licence or redistribution terms are included in this repository. Add the licence that matches how you intend to sell and distribute this template before offering it to customers.
