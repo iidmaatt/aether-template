@@ -487,3 +487,17 @@ button { font: inherit; }
 .waitlist-button{min-width:220px}.waitlist-note{display:block;margin-top:18px;color:#817988;font-size:9px}
 @media(max-width:900px){.section{padding:95px 0}.feature-grid{grid-template-columns:1fr 1fr}.feature-card-large{grid-column:span 2}.feature-card-large .feature-visual{height:150px}.workflow-layout{gap:55px}.faq-layout{gap:55px}.price-card{padding-inline:21px}}
 @media(max-width:620px){.section{padding:78px 0}.section-heading{margin-bottom:34px}.heading-row{display:block}.section h2{font-size:clamp(39px,10vw,53px)}.heading-row .section-intro{margin-top:20px}.feature-grid,.pricing-grid{grid-template-columns:1fr}.feature-card-large{grid-column:auto}.feature-card{min-height:0;padding:22px}.feature-visual,.feature-card-large .feature-visual{height:165px}.workflow-layout,.faq-layout{grid-template-columns:1fr;gap:42px}.workflow-step{grid-template-columns:30px 1fr 20px;gap:12px;padding:22px 0}.section-heading-centered .section-intro{padding-inline:10px}.price-card{padding:29px 25px}.faq-section{padding-block:78px}.waitlist-section{padding:82px 0 88px}.waitlist-content h2{font-size:clamp(45px,11vw,60px)}}
+
+
+/* Footer */
+.site-footer{padding:33px 0 23px;background:#100f12}
+.footer-main,.footer-bottom{display:flex;align-items:center;justify-content:space-between}
+.footer-main{padding-bottom:28px}
+.footer-main p{color:var(--color-muted);font-size:11px}
+.back-to-top{color:var(--color-violet-soft);font-size:8px;letter-spacing:.15em}
+.footer-bottom{padding-top:18px;border-top:1px solid var(--color-line);color:#77717e;font-size:7px;letter-spacing:.15em}
+@media(max-width:620px){
+ .footer-main{flex-wrap:wrap;gap:12px}
+ .footer-main p{order:3;width:100%;margin:0}
+ .footer-bottom{gap:15px;font-size:6px}
+}
